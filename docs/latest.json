@@ -76,6 +76,60 @@
       "windGustPeakWindowHrs": 3
     }
   },
+  "_bknEhz|~N-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "2026-12-06T20:45:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "_bknEhz|~N-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 33.9768,
+    "lon": -83.87509,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Watch"
+      ],
+      "precip7dIn": 0.7,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 66.3,
+      "windGustMph": 27.5,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "_bznEf}jfO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 6,
+    "estRestore": "2026-12-06T19:30:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "_bznEf}jfO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.0536,
+    "lon": -85.09412,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Watch"
+      ],
+      "precip7dIn": 0.64,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.016,
+      "tempF": 71.6,
+      "windGustMph": 34.7,
+      "windGustPeakWindowHrs": 3
+    }
+  },
   "_cj}D`vtoN-None": {
     "cause": "Unknown",
     "county": null,
@@ -126,6 +180,31 @@
       "windGustPeakWindowHrs": 3
     }
   },
+  "_e}dEn}leO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "2026-12-06T19:45:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "_e}dEn}leO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 32.43104,
+    "lon": -84.94056,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [],
+      "precip7dIn": 0.77,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.016,
+      "tempF": 73.6,
+      "windGustMph": 26.6,
+      "windGustPeakWindowHrs": 3
+    }
+  },
   "_fkpExmv~N-None": {
     "cause": "Unknown",
     "county": null,
@@ -153,7 +232,7 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "_lastChecked": "2026-12-06T10:51:32.992240+00:00",
+  "_lastChecked": "2026-12-06T18:57:25.839794+00:00",
   "_naeE|qgeO-None": {
     "cause": "Unknown",
     "county": null,
@@ -350,9 +429,9 @@
     "lat": 32.48032,
     "lon": -84.94756,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2026-12-06T18:57:25.839794+00:00",
     "startDate": "2026-12-06T10:51:32.992240+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [
@@ -1212,7 +1291,7 @@
     "estRestore": "ETR-NULL",
     "firstSeen": "2026-11-30T22:45:43.066066+00:00",
     "id": "enopE`mo~N-None",
-    "lastSeen": "2026-12-06T10:51:32.992240+00:00",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
     "lat": 34.32691,
     "lon": -83.80641,
     "outageType": "",
@@ -1252,6 +1331,35 @@
       "precipIn": 0.0,
       "tempF": 63.7,
       "windGustMph": 15.9,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "epntEfljiO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 45,
+    "estRestore": "2026-12-06T19:15:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "epntEfljiO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.97747,
+    "lon": -85.58292,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Severe Thunderstorm Warning",
+        "Tornado Watch",
+        "Flood Watch"
+      ],
+      "precip7dIn": 3.6,
+      "precip7dWindowHrs": 168,
+      "precipIn": 1.43,
+      "tempF": 70.6,
+      "windGustMph": 46.1,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -1316,9 +1424,9 @@
     "lat": 32.79187,
     "lon": -83.67007,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2026-12-06T18:57:25.839794+00:00",
     "startDate": "2026-12-06T10:51:32.992240+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [
@@ -1329,6 +1437,34 @@
       "precipIn": 0.0,
       "tempF": 59.9,
       "windGustMph": 6.0,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "eu}pE~pn`O-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "ETR-NULL",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "eu}pE~pn`O-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.39971,
+    "lon": -84.1296,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Watch",
+        "Flood Watch"
+      ],
+      "precip7dIn": 4.38,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.382,
+      "tempF": 61.5,
+      "windGustMph": 16.3,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -1404,31 +1540,6 @@
       "precipIn": 0.0,
       "tempF": 67.6,
       "windGustMph": 19.7,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "gacnEdchaO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-04T09:30:00Z",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "gacnEdchaO-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 33.93572,
-    "lon": -84.26051,
-    "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 0.69,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.016,
-      "tempF": 57.1,
-      "windGustMph": 16.8,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -1585,6 +1696,31 @@
       "precipIn": 0.028,
       "tempF": 68.1,
       "windGustMph": 13.2,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "gp|eE`wruN-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "ETR-NULL",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "gp|eE`wruN-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 32.59156,
+    "lon": -82.34881,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [],
+      "precip7dIn": 0.57,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 74.4,
+      "windGustMph": 19.0,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -2102,31 +2238,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "k_zqE|pwaO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-04T11:30:00Z",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "k_zqE|pwaO-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 34.5447,
-    "lon": -84.33951,
-    "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 1.56,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.0,
-      "tempF": 52.4,
-      "windGustMph": 21.9,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "kbrnEtgdfO-None": {
     "cause": "Unknown",
     "county": null,
@@ -2199,6 +2310,35 @@
       "precipIn": 0.0,
       "tempF": 64.0,
       "windGustMph": 16.1,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "khntEfo|hO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "2026-12-06T19:00:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "khntEfo|hO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.97622,
+    "lon": -85.51172,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Severe Thunderstorm Warning",
+        "Tornado Watch",
+        "Flood Watch"
+      ],
+      "precip7dIn": 1.34,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.527,
+      "tempF": 67.9,
+      "windGustMph": 43.4,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -2276,6 +2416,34 @@
       "precipIn": 0.016,
       "tempF": 66.0,
       "windGustMph": 9.6,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "klkqEvxgbO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 6,
+    "estRestore": "2026-12-06T20:15:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "klkqEvxgbO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.46998,
+    "lon": -84.42268,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Watch",
+        "Flood Watch"
+      ],
+      "precip7dIn": 4.03,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.072,
+      "tempF": 62.8,
+      "windGustMph": 24.8,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -2735,6 +2903,33 @@
       "windGustPeakWindowHrs": 3
     }
   },
+  "mgvnEpnlcO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 5,
+    "estRestore": "2026-12-06T20:15:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "mgvnEpnlcO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.03399,
+    "lon": -84.61049,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Watch"
+      ],
+      "precip7dIn": 1.59,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 67.8,
+      "windGustMph": 30.4,
+      "windGustPeakWindowHrs": 3
+    }
+  },
   "mianEvxaaO-None": {
     "cause": "Unknown",
     "county": null,
@@ -3002,9 +3197,9 @@
     "lat": 33.24359,
     "lon": -82.94983,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2026-12-06T18:57:25.839794+00:00",
     "startDate": "2026-12-06T10:51:32.992240+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [
@@ -3072,31 +3267,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "oaulE|c_dO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-04T09:00:00Z",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "oaulE|c_dO-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 33.70024,
-    "lon": -84.70607,
-    "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 1.0,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.0,
-      "tempF": 60.7,
-      "windGustMph": 21.0,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "ocmiEdbo{N-None": {
     "cause": "Unknown",
     "county": null,
@@ -3146,56 +3316,6 @@
       "precipIn": 0.0,
       "tempF": 71.6,
       "windGustMph": 11.6,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "odbmEv_dbO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 96,
-    "estRestore": "2026-12-04T07:45:00Z",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "odbmEv_dbO-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 33.76728,
-    "lon": -84.40332,
-    "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 0.84,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.0,
-      "tempF": 59.7,
-      "windGustMph": 19.2,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "odzoE`wubO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 5,
-    "estRestore": "ETR-EXP",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "odzoE`wubO-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 34.21784,
-    "lon": -84.49409,
-    "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 1.11,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.0,
-      "tempF": 56.3,
-      "windGustMph": 22.1,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -3339,9 +3459,9 @@
     "lat": 31.01016,
     "lon": -84.80542,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2026-12-06T18:57:25.839794+00:00",
     "startDate": "2026-12-06T10:51:32.992240+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [
@@ -3416,9 +3536,9 @@
     "lat": 31.89337,
     "lon": -82.60358,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2026-12-06T18:57:25.839794+00:00",
     "startDate": "2026-12-06T10:51:32.992240+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [
@@ -3534,6 +3654,36 @@
       "windGustPeakWindowHrs": 3
     }
   },
+  "qj~rExhshO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "2026-12-06T20:30:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "qj~rExhshO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.73081,
+    "lon": -85.46461,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Warning",
+        "Severe Thunderstorm Warning",
+        "Tornado Watch",
+        "Flood Watch"
+      ],
+      "precip7dIn": 4.42,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.126,
+      "tempF": 67.2,
+      "windGustMph": 49.9,
+      "windGustPeakWindowHrs": 3
+    }
+  },
   "qngkEfzisN-None": {
     "cause": "Unknown",
     "county": null,
@@ -3556,6 +3706,33 @@
       "precipIn": 0.0,
       "tempF": 73.7,
       "windGustMph": 12.3,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "qq`qEj}}gO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 13,
+    "estRestore": "2026-12-06T22:00:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "qq`qEj}}gO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.41449,
+    "lon": -85.35526,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Watch"
+      ],
+      "precip7dIn": 5.88,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.438,
+      "tempF": 71.6,
+      "windGustMph": 42.5,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -3690,6 +3867,33 @@
       "windGustPeakWindowHrs": 3
     }
   },
+  "scanE`r|aO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "2026-12-06T21:00:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "scanE`r|aO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 33.92586,
+    "lon": -84.36529,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Watch"
+      ],
+      "precip7dIn": 5.51,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 69.1,
+      "windGustMph": 28.0,
+      "windGustPeakWindowHrs": 3
+    }
+  },
   "scmhEtidcO-None": {
     "cause": "Unknown",
     "county": null,
@@ -3740,28 +3944,30 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "sn_mE|yh`O-None": {
+  "sldmEzxl`O-None": {
     "cause": "Unknown",
     "county": null,
-    "customers": 4,
-    "estRestore": "ETR-NULL",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "sn_mE|yh`O-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 33.75354,
-    "lon": -84.10031,
+    "customers": 35,
+    "estRestore": "2026-12-06T20:45:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "sldmEzxl`O-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 33.77882,
+    "lon": -84.12062,
     "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
     "utility": "Georgia Power",
     "weather": {
-      "alerts": [],
-      "precip7dIn": 0.34,
+      "alerts": [
+        "Tornado Watch"
+      ],
+      "precip7dIn": 0.46,
       "precip7dWindowHrs": 168,
       "precipIn": 0.0,
-      "tempF": 58.7,
-      "windGustMph": 13.9,
+      "tempF": 68.4,
+      "windGustMph": 29.8,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -3787,6 +3993,31 @@
       "precipIn": 0.0,
       "tempF": 71.0,
       "windGustMph": 18.1,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "syh{DzvlsN-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "2026-12-06T21:00:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "syh{DzvlsN-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 30.85226,
+    "lon": -81.99038,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [],
+      "precip7dIn": 0.05,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 77.5,
+      "windGustMph": 16.1,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -3866,6 +4097,33 @@
       "precipIn": 0.0,
       "tempF": 60.6,
       "windGustMph": 14.5,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "s}tnEjwmfO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 10,
+    "estRestore": "2026-12-06T20:30:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "s}tnEjwmfO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.0273,
+    "lon": -85.10854,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Tornado Watch"
+      ],
+      "precip7dIn": 0.23,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 71.4,
+      "windGustMph": 35.1,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -4068,6 +4326,34 @@
       "precipIn": 0.0,
       "tempF": 63.7,
       "windGustMph": 6.7,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "uqnqErbthO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 4,
+    "estRestore": "2026-12-06T20:30:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "uqnqErbthO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.48619,
+    "lon": -85.46874,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Severe Thunderstorm Warning",
+        "Tornado Watch"
+      ],
+      "precip7dIn": 2.61,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.681,
+      "tempF": 70.9,
+      "windGustMph": 37.6,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -4380,31 +4666,6 @@
       "precipIn": 0.0,
       "tempF": 63.5,
       "windGustMph": 12.3,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "wlpkEpcqvN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-04T10:00:00Z",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "wlpkEpcqvN-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 33.5126,
-    "lon": -82.50441,
-    "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 0.06,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.0,
-      "tempF": 55.8,
-      "windGustMph": 13.4,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -5128,31 +5389,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "{jamEzgdbO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-04T08:30:00Z",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "{jamEzgdbO-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 33.76318,
-    "lon": -84.40462,
-    "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 0.84,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.0,
-      "tempF": 59.7,
-      "windGustMph": 19.2,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "{kkbErqllN-None": {
     "cause": "Unknown",
     "county": null,
@@ -5277,6 +5513,35 @@
       "precipIn": null,
       "tempF": null,
       "windGustMph": null,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "{xntEtiqhO-None": {
+    "cause": "Unknown",
+    "county": null,
+    "customers": 22,
+    "estRestore": "2026-12-06T19:45:00Z",
+    "firstSeen": "2026-12-06T18:57:25.839794+00:00",
+    "id": "{xntEtiqhO-None",
+    "lastSeen": "2026-12-06T18:57:25.839794+00:00",
+    "lat": 34.97886,
+    "lon": -85.45451,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2026-12-06T18:57:25.839794+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Severe Thunderstorm Warning",
+        "Tornado Watch",
+        "Flood Watch"
+      ],
+      "precip7dIn": 1.34,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.527,
+      "tempF": 67.9,
+      "windGustMph": 43.4,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -5547,9 +5812,9 @@
     "lat": 33.41071,
     "lon": -82.07716,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2026-12-06T18:57:25.839794+00:00",
     "startDate": "2026-12-06T10:51:32.992240+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [
@@ -5585,31 +5850,6 @@
       "precipIn": 0.382,
       "tempF": 62.0,
       "windGustMph": 10.7,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "}|xbEjl_oN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-04T09:45:00Z",
-    "firstSeen": "2026-12-04T07:22:33.580857+00:00",
-    "id": "}|xbEjl_oN-None",
-    "lastSeen": "2026-12-04T07:22:33.580857+00:00",
-    "lat": 32.08159,
-    "lon": -81.26678,
-    "outageType": "",
-    "resolvedAt": "2026-12-04T16:09:42.445266+00:00",
-    "startDate": "2026-12-04T07:22:33.580857+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 0.07,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.0,
-      "tempF": 58.1,
-      "windGustMph": 15.4,
       "windGustPeakWindowHrs": 3
     }
   },
