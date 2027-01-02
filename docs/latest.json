@@ -99,54 +99,29 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "_lastChecked": "2027-01-02T00:08:41.016826+00:00",
-  "_uplEvcz_O-None": {
+  "_lastChecked": "2027-01-02T05:57:51.891306+00:00",
+  "_wsoExfe_O-None": {
     "cause": "Unknown",
-    "county": null,
+    "county": "Hall County",
     "customers": 4,
-    "estRestore": "2026-12-30T23:45:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "_uplEvcz_O-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.67776,
-    "lon": -84.02508,
+    "estRestore": "2027-01-02T07:45:00Z",
+    "firstSeen": "2027-01-02T05:57:51.891306+00:00",
+    "id": "_wsoExfe_O-None",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
+    "lat": 34.18496,
+    "lon": -83.91805,
     "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
+    "resolvedAt": null,
+    "startDate": "2027-01-02T05:57:51.891306+00:00",
+    "status": "Active",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
-      "precip7dIn": null,
+      "precip7dIn": 0.39,
       "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "_{wlErljbO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "ETR-NULL",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "_{wlErljbO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.71456,
-    "lon": -84.4361,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
+      "precipIn": 0.0,
+      "tempF": 46.5,
+      "windGustMph": 8.1,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -211,9 +186,9 @@
     "lat": 33.85921,
     "lon": -84.41725,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-02T00:08:41.016826+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -361,9 +336,9 @@
     "lat": 32.50945,
     "lon": -84.90543,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-01T18:30:51.083267+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -450,6 +425,33 @@
       "windGustPeakWindowHrs": 3
     }
   },
+  "aqm}DjhtuN-None": {
+    "cause": "Unknown",
+    "county": "Ware County",
+    "customers": 8,
+    "estRestore": "2027-01-02T07:45:00Z",
+    "firstSeen": "2027-01-02T05:57:51.891306+00:00",
+    "id": "aqm}DjhtuN-None",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
+    "lat": 31.20417,
+    "lon": -82.3567,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2027-01-02T05:57:51.891306+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [
+        "Frost Advisory"
+      ],
+      "precip7dIn": 0.13,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 35.1,
+      "windGustMph": 3.1,
+      "windGustPeakWindowHrs": 3
+    }
+  },
   "asfbEvhnlN-None": {
     "cause": "Unknown",
     "county": "Chatham County",
@@ -457,7 +459,7 @@
     "estRestore": "ETR-NULL",
     "firstSeen": "2026-12-31T16:52:36.061309+00:00",
     "id": "asfbEvhnlN-None",
-    "lastSeen": "2027-01-02T00:08:41.016826+00:00",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
     "lat": 31.98785,
     "lon": -80.85148,
     "outageType": "",
@@ -497,31 +499,6 @@
       "precipIn": 0.0,
       "tempF": 46.6,
       "windGustMph": 12.1,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "ayebEjtumN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 6,
-    "estRestore": "2026-12-30T23:00:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "ayebEjtumN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 31.98369,
-    "lon": -81.05302,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -575,28 +552,28 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "cjffEb|e~N-None": {
+  "cednEjbxaO-None": {
     "cause": "Unknown",
-    "county": null,
+    "county": "DeKalb County",
     "customers": 4,
-    "estRestore": "2026-12-30T22:00:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "cjffEb|e~N-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.64178,
-    "lon": -83.75762,
+    "estRestore": "2027-01-02T14:00:00Z",
+    "firstSeen": "2027-01-02T05:57:51.891306+00:00",
+    "id": "cednEjbxaO-None",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
+    "lat": 33.94146,
+    "lon": -84.3423,
     "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
+    "resolvedAt": null,
+    "startDate": "2027-01-02T05:57:51.891306+00:00",
+    "status": "Active",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
-      "precip7dIn": null,
+      "precip7dIn": 0.44,
       "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
+      "precipIn": 0.0,
+      "tempF": 48.2,
+      "windGustMph": 6.3,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -636,9 +613,9 @@
     "lat": 33.3541,
     "lon": -84.12153,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-02T00:08:41.016826+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -647,6 +624,31 @@
       "precipIn": 0.0,
       "tempF": 46.8,
       "windGustMph": 7.4,
+      "windGustPeakWindowHrs": 3
+    }
+  },
+  "cqmnExur_O-None": {
+    "cause": "Unknown",
+    "county": "Gwinnett County",
+    "customers": 16,
+    "estRestore": "2027-01-02T08:45:00Z",
+    "firstSeen": "2027-01-02T05:57:51.891306+00:00",
+    "id": "cqmnExur_O-None",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
+    "lat": 33.98946,
+    "lon": -83.98701,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2027-01-02T05:57:51.891306+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [],
+      "precip7dIn": 0.43,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 45.9,
+      "windGustMph": 8.1,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -825,31 +827,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "ec{lEblv`O-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "ec{lEblv`O-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.73123,
-    "lon": -84.16978,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "eh{lEnwvbO-None": {
     "cause": "Unknown",
     "county": "Fulton County",
@@ -863,56 +840,6 @@
     "outageType": "",
     "resolvedAt": "2026-12-31T22:24:40.092433+00:00",
     "startDate": "2026-12-31T16:52:36.061309+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "eivbEr{umN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T23:00:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "eivbEr{umN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.06819,
-    "lon": -81.05418,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "ekydElrjeO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T23:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "ekydElrjeO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.41155,
-    "lon": -84.92855,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
     "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
@@ -1100,31 +1027,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "e~rkEtvlbO-None": {
-    "cause": "Unknown",
-    "county": "Fayette County",
-    "customers": 4,
-    "estRestore": "ETR-NULL",
-    "firstSeen": "2026-12-30T15:21:47.947438+00:00",
-    "id": "e~rkEtvlbO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.52563,
-    "lon": -84.44795,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T15:21:47.947438+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "e~umE|avbO-None": {
     "cause": "Unknown",
     "county": "Cobb County",
@@ -1250,56 +1152,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "grmkExr}aO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 15,
-    "estRestore": "ETR-NULL",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "grmkExr}aO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.49812,
-    "lon": -84.37053,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "gsmcEhudwN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T23:45:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "gsmcEhudwN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.18756,
-    "lon": -82.60453,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "guqjEh}jsN-None": {
     "cause": "Unknown",
     "county": "Richmond County",
@@ -1322,110 +1174,6 @@
       "precipIn": 0.0,
       "tempF": 34.0,
       "windGustMph": 6.3,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "gxmfE`q~bO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T23:15:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "gxmfE`q~bO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.67988,
-    "lon": -84.53921,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "gzllEjefbO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 9,
-    "estRestore": "ETR-NULL",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "gzllEjefbO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.65812,
-    "lon": -84.41446,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "g|t}D|ltuN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 5,
-    "estRestore": "2026-12-30T23:00:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "g|t}D|ltuN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 31.2418,
-    "lon": -82.35743,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [
-        "Freeze Watch",
-        "Freeze Warning",
-        "Flood Warning"
-      ],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "g~nlEvexbO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 61,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "g~nlEvexbO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.669,
-    "lon": -84.50668,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -1536,7 +1284,7 @@
     "estRestore": "ETR-NULL",
     "firstSeen": "2027-01-02T00:08:41.016826+00:00",
     "id": "isubEpd_nN-None",
-    "lastSeen": "2027-01-02T00:08:41.016826+00:00",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
     "lat": 32.06469,
     "lon": -81.10169,
     "outageType": "",
@@ -1554,31 +1302,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "itp`Erxp}N-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T23:45:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "itp`Erxp}N-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 31.71157,
-    "lon": -83.64954,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "iwm_EvmroN-None": {
     "cause": "Unknown",
     "county": "McIntosh County",
@@ -1592,31 +1315,6 @@
     "outageType": "",
     "resolvedAt": "2026-12-31T22:24:40.092433+00:00",
     "startDate": "2026-12-31T16:52:36.061309+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "iw|dEvskeO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T23:15:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "iw|dEvskeO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.42885,
-    "lon": -84.93388,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
     "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
@@ -1779,31 +1477,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "kutpEdrf~N-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "kutpEdrf~N-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 34.35366,
-    "lon": -83.76115,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "m_fcEbifxN-None": {
     "cause": "Unknown",
     "county": "Wheeler County",
@@ -1931,31 +1604,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "mignE`x{{N-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 159,
-    "estRestore": "2026-12-30T22:45:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "mignE`x{{N-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.95751,
-    "lon": -83.37809,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "mkkkEfzgtN-None": {
     "cause": "Unknown",
     "county": "Columbia County",
@@ -1992,9 +1640,9 @@
     "lat": 32.83655,
     "lon": -83.61763,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-02T00:08:41.016826+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -2109,31 +1757,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "oj_kEhrs`O-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "ETR-NULL",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "oj_kEhrs`O-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.4252,
-    "lon": -84.15541,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "oycjExukyN-None": {
     "cause": "Unknown",
     "county": "Hancock County",
@@ -2172,56 +1795,6 @@
     "outageType": "",
     "resolvedAt": "2026-12-31T22:24:40.092433+00:00",
     "startDate": "2026-12-31T16:52:36.061309+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "o{|kE`jhtN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "o{|kE`jhtN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.5764,
-    "lon": -82.13169,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "q_ilEjh|aO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 10,
-    "estRestore": "2026-12-30T23:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "q_ilEjh|aO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.63849,
-    "lon": -84.36374,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
     "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
@@ -2441,7 +2014,7 @@
     "estRestore": "ETR-NULL",
     "firstSeen": "2027-01-01T18:30:51.083267+00:00",
     "id": "qv_cE|qunN-None",
-    "lastSeen": "2027-01-02T00:08:41.016826+00:00",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
     "lat": 32.11641,
     "lon": -81.21647,
     "outageType": "",
@@ -2534,56 +2107,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "sbpbEzutxN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 11,
-    "estRestore": "2026-12-31T00:15:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "sbpbEzutxN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.03642,
-    "lon": -82.85038,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "seekEvqktN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:00:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "seekEvqktN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.45514,
-    "lon": -82.14828,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "sezmE`sm_O-None": {
     "cause": "Unknown",
     "county": "Gwinnett County",
@@ -2606,31 +2129,6 @@
       "precipIn": 0.0,
       "tempF": 52.9,
       "windGustMph": 9.4,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "sjrbErswxN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T23:45:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "sjrbErswxN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.04794,
-    "lon": -82.86538,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -2695,9 +2193,9 @@
     "lat": 32.02298,
     "lon": -81.09715,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-02T00:08:41.016826+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -2706,31 +2204,6 @@
       "precipIn": 0.0,
       "tempF": 46.3,
       "windGustMph": 5.8,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "snpkExwltN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "ETR-NULL",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "snpkExwltN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.5129,
-    "lon": -82.15437,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -2770,9 +2243,9 @@
     "lat": 34.26602,
     "lon": -83.86105,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-01T18:30:51.083267+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -2781,31 +2254,6 @@
       "precipIn": 0.0,
       "tempF": 49.0,
       "windGustMph": 11.2,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "ssukEvlz`O-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:45:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "ssukEvlz`O-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.5393,
-    "lon": -84.19036,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -2934,28 +2382,28 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "umqbErj|mN-None": {
+  "uh}oEl~k`O-None": {
     "cause": "Unknown",
-    "county": null,
+    "county": "Forsyth County",
     "customers": 4,
-    "estRestore": "2026-12-30T23:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "umqbErj|mN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.04331,
-    "lon": -81.0873,
+    "estRestore": "2027-01-02T06:30:00Z",
+    "firstSeen": "2027-01-02T05:57:51.891306+00:00",
+    "id": "uh}oEl~k`O-None",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
+    "lat": 34.23387,
+    "lon": -84.11639,
     "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
+    "resolvedAt": null,
+    "startDate": "2027-01-02T05:57:51.891306+00:00",
+    "status": "Active",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
-      "precip7dIn": null,
+      "precip7dIn": 0.38,
       "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
+      "precipIn": 0.0,
+      "tempF": 47.3,
+      "windGustMph": 6.9,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -2999,31 +2447,6 @@
     "outageType": "",
     "resolvedAt": "2026-12-31T22:24:40.092433+00:00",
     "startDate": "2026-12-31T16:52:36.061309+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "uo_nEpr{aO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "uo_nEpr{aO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.91755,
-    "lon": -84.36025,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
     "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
@@ -3136,31 +2559,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "w_wkEty_aO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "ETR-NULL",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "w_wkEty_aO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.54636,
-    "lon": -84.21803,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "w`vkE`i}aO-None": {
     "cause": "Unknown",
     "county": "Clayton County",
@@ -3183,56 +2581,6 @@
       "precipIn": 0.0,
       "tempF": 57.2,
       "windGustMph": 8.5,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "wbsbExx`nN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "wbsbExx`nN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.0518,
-    "lon": -81.11005,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "wepmEvl_aO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:00:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "wepmEvl_aO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.83916,
-    "lon": -84.21596,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -3299,31 +2647,6 @@
     "outageType": "",
     "resolvedAt": "2026-12-31T22:24:40.092433+00:00",
     "startDate": "2026-12-31T16:52:36.061309+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "wnhmEfqebO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 8,
-    "estRestore": "2026-12-30T22:15:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "wnhmEfqebO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.79964,
-    "lon": -84.41124,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
     "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
@@ -3518,7 +2841,7 @@
     "estRestore": "ETR-NULL",
     "firstSeen": "2026-12-27T23:02:36.395493+00:00",
     "id": "yd~~Dfi`yN-None",
-    "lastSeen": "2027-01-02T00:08:41.016826+00:00",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
     "lat": 31.45309,
     "lon": -82.9098,
     "outageType": "",
@@ -3533,31 +2856,6 @@
       "precipIn": 0.142,
       "tempF": 51.8,
       "windGustMph": 19.0,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "yhlgE`rj}N-None": {
-    "cause": "Unknown",
-    "county": "Bibb County",
-    "customers": 4,
-    "estRestore": "2026-12-30T23:00:00Z",
-    "firstSeen": "2026-12-28T10:34:42.191781+00:00",
-    "id": "yhlgE`rj}N-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 32.83613,
-    "lon": -83.61777,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-28T10:34:42.191781+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": 2.59,
-      "precip7dWindowHrs": 168,
-      "precipIn": 0.0,
-      "tempF": 39.1,
-      "windGustMph": 29.5,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -3599,9 +2897,9 @@
     "lat": 33.85613,
     "lon": -84.46094,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-02T00:08:41.016826+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -3651,31 +2949,6 @@
     "outageType": "",
     "resolvedAt": "2026-12-31T22:24:40.092433+00:00",
     "startDate": "2026-12-31T16:52:36.061309+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "ytopEnet~N-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 9,
-    "estRestore": "2026-12-30T22:45:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "ytopEnet~N-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 34.32797,
-    "lon": -83.8308,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
     "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
@@ -3888,31 +3161,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "{cz|Dr}spN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T21:45:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "{cz|Dr}spN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 31.10478,
-    "lon": -81.53578,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "{d|mEnxn`O-None": {
     "cause": "Unknown",
     "county": "Gwinnett County",
@@ -4088,31 +3336,6 @@
       "windGustPeakWindowHrs": 3
     }
   },
-  "{n|kEffmbO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "{n|kEffmbO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.57438,
-    "lon": -84.45044,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
   "{n~mEzc|dO-None": {
     "cause": "Unknown",
     "county": "Paulding County",
@@ -4149,9 +3372,9 @@
     "lat": 32.53646,
     "lon": -84.99565,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-02T00:08:41.016826+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -4263,6 +3486,31 @@
       "windGustPeakWindowHrs": 3
     }
   },
+  "}etpEj{cdO-None": {
+    "cause": "Unknown",
+    "county": "Bartow County",
+    "customers": 22,
+    "estRestore": "2027-01-02T09:00:00Z",
+    "firstSeen": "2027-01-02T05:57:51.891306+00:00",
+    "id": "}etpEj{cdO-None",
+    "lastSeen": "2027-01-02T05:57:51.891306+00:00",
+    "lat": 34.35119,
+    "lon": -84.7303,
+    "outageType": "",
+    "resolvedAt": null,
+    "startDate": "2027-01-02T05:57:51.891306+00:00",
+    "status": "Active",
+    "utility": "Georgia Power",
+    "weather": {
+      "alerts": [],
+      "precip7dIn": 0.33,
+      "precip7dWindowHrs": 168,
+      "precipIn": 0.0,
+      "tempF": 49.3,
+      "windGustMph": 5.8,
+      "windGustPeakWindowHrs": 3
+    }
+  },
   "}fybEj}}mN-None": {
     "cause": "Unknown",
     "county": "Chatham County",
@@ -4274,9 +3522,9 @@
     "lat": 32.08319,
     "lon": -81.09542,
     "outageType": "",
-    "resolvedAt": null,
+    "resolvedAt": "2027-01-02T05:57:51.891306+00:00",
     "startDate": "2027-01-02T00:08:41.016826+00:00",
-    "status": "Active",
+    "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
       "alerts": [],
@@ -4285,81 +3533,6 @@
       "precipIn": 0.0,
       "tempF": 46.5,
       "windGustMph": 5.4,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "}htqEhyo_O-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "}htqEhyo_O-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 34.51551,
-    "lon": -83.97221,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "}h~kEt|gtN-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 34,
-    "estRestore": "2026-12-30T23:15:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "}h~kEt|gtN-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 33.58367,
-    "lon": -82.12955,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "}ksoEb|~eO-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 4,
-    "estRestore": "2026-12-30T22:30:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "}ksoEb|~eO-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 34.18319,
-    "lon": -85.0325,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
       "windGustPeakWindowHrs": 3
     }
   },
@@ -4479,31 +3652,6 @@
     "outageType": "",
     "resolvedAt": "2026-12-31T22:24:40.092433+00:00",
     "startDate": "2026-12-31T16:52:36.061309+00:00",
-    "status": "Restored",
-    "utility": "Georgia Power",
-    "weather": {
-      "alerts": [],
-      "precip7dIn": null,
-      "precip7dWindowHrs": 168,
-      "precipIn": null,
-      "tempF": null,
-      "windGustMph": null,
-      "windGustPeakWindowHrs": 3
-    }
-  },
-  "}|ppE|bs|N-None": {
-    "cause": "Unknown",
-    "county": null,
-    "customers": 9,
-    "estRestore": "2026-12-30T23:00:00Z",
-    "firstSeen": "2026-12-30T21:30:14.944879+00:00",
-    "id": "}|ppE|bs|N-None",
-    "lastSeen": "2026-12-30T21:30:14.944879+00:00",
-    "lat": 34.33439,
-    "lon": -83.49759,
-    "outageType": "",
-    "resolvedAt": "2026-12-31T01:51:13.176180+00:00",
-    "startDate": "2026-12-30T21:30:14.944879+00:00",
     "status": "Restored",
     "utility": "Georgia Power",
     "weather": {
